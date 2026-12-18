@@ -178,10 +178,15 @@ PIArena strategy search for the adaptive-attack setting lives in `scripts/piaren
 ## Citation
 
 ```bibtex
-@misc{chen2026latentshield,
-  title={LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring},
-  author={Chen, Baicheng and Satheesh, Anirudh and Yuan, Lingzhi and Gjerstad, Drew and Mendez, Andrew and Gnanaraj, Ami Britti Antoni and Kang, Mingyu and Leinwand, Benjamin and Schoen, Andrew Adams and Huang, Furong},
-  year={2026}
+@inproceedings{chen2027latentshield,
+  title = {{LatentShield}: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring},
+  author = {Chen, Baicheng and Satheesh, Anirudh and Yuan, Lingzhi and Gjerstad, Drew and Mendez, Andrew and Gnanaraj, Ami Britti Antoni and Kang, Mingyu and Leinwand, Benjamin and Schoen, Andrew Adams and Huang, Furong},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year = {2027},
+  eprint = {2612.12681},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2612.12681}
 }
 ```
 
