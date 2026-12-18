@@ -1,0 +1,29 @@
+# Paper stack: Python 3.12, vLLM 0.11, PyTorch with the matching CUDA build.
+# Install torch from the PyTorch index for your CUDA version before this file.
+# spacy is only required by the upstream copyright-behavior evaluator in
+# eval_utils.py. The text benchmarks in this release do not import it.
+# spacy==3.7.2
+confection==0.1.4
+vllm>=0.11
+transformers
+datasets
+pyyaml
+huggingface_hub
+scikit-learn
+fschat
+ray
+openai>=1.25.1
+anthropic
+google-generativeai
+google-cloud-aiplatform
+torchvision
+sentence_transformers
+matplotlib
+accelerate
+datasketch
+pandas
+scipy
+art  # for ArtPrompt
+tenacity  # for ArtPrompt
+boto3
+bpe
