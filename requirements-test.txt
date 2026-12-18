@@ -1,0 +1,8 @@
+pytest
+transformers
+accelerate
+huggingface_hub
+datasketch
+pyyaml
+requests
+scipy
